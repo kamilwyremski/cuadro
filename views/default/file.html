@@ -59,7 +59,7 @@
 					<script>
 						var wykop_url=location.href;
 						var wykop_title=encodeURIComponent(document.title);
-						var wykop_desc=encodeURIComponent('{{ file.description }}');
+						var wykop_desc=encodeURIComponent('{{ file.description|json_encode|raw }}');
 						var widget_bg='FFFFFF';
 						var widget_type='compact2';
 						var widget_bold=true;
