@@ -11,3 +11,5 @@ After copying the files to the server in the site directory, run the command to 
 ```
 composer install
 ```
+
+If you find this script useful, you can support my work by buying me a coffee: https://buymeacoffee.com/kamil.wyremski
